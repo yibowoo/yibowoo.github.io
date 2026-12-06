@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yibowoo.github.io/sitemap.xml
+Sitemap: https://yibowoo.dev/sitemap.xml

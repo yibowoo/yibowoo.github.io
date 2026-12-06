@@ -1,4 +1,4 @@
-# yibowoo.github.io
+# yibowoo.dev
 
 Personal site: one hand-written `index.html` (inline CSS and a small script that draws the flame graph), one font file and a portrait.
 
